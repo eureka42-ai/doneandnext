@@ -1,5 +1,5 @@
 {
-  "description": "On session start, load DONEANDNEXT.md so Claude resumes where the project stopped.",
+  "description": "Load DONEANDNEXT.md on session start; autosave it whenever the project changes.",
   "hooks": {
     "SessionStart": [
       {
@@ -8,6 +8,17 @@
           {
             "type": "command",
             "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/resume.sh\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/autosave.sh\"",
             "timeout": 10
           }
         ]

@@ -1,6 +1,6 @@
 {
   "name": "doneandnext",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Doneandnext by eureka42: keeps a detailed DONEANDNEXT.md with the project's idea, what is done (commits, merges, deploys) and what comes next, so every new session picks up exactly where the last one stopped.",
   "author": {
     "name": "eureka42"

@@ -9,6 +9,10 @@ Write `DONEANDNEXT.md` at the project root. Another Claude session, with no memo
 
 Write the file in the language the user speaks with you. Keep section headings as in the template.
 
+## Quick mode (automatic saves)
+
+When the Doneandnext autosave asks for a save and `DONEANDNEXT.md` already exists, do not redo the full analysis. Run only `git status --short`, `git log --oneline -5` and `git rev-parse --short HEAD`. Then edit the file in place: update "Where we stopped", add what this work did to "Done", fix "Next steps", "Git" and "Deploys" if they changed, refresh the header and the `<!-- last-commit: ... -->` footer. Then end your reply with the line the autosave asked for. If the file does not exist yet, do the full process below.
+
 ## 1. Gather facts (run what applies, skip what fails)
 
 - **Existing file**: if `DONEANDNEXT.md` exists, read it first. Update it; never drop history, decisions or open items that are still true.

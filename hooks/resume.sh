@@ -7,7 +7,7 @@ echo "== Doneandnext by eureka42 =="
 echo "This project has a $f handoff file. Read it below and continue EXACTLY where it stopped:"
 echo "start with the first item of 'Next steps' unless the user asks for something else."
 echo "Briefly tell the user where the project stands and what you will do next."
-echo "When a meaningful chunk of work is finished (commit, merge, deploy, decision), update $f with the doneandnext:save skill."
+echo "Doneandnext saves automatically: after you change the project you will be asked to update $f."
 echo
 
 # Show work that happened after the file was last saved, so Claude is not fooled by a stale handoff.
