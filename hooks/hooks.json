@@ -1,0 +1,17 @@
+{
+  "description": "On session start, load DONEANDNEXT.md so Claude resumes where the project stopped.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/resume.sh\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

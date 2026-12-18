@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "eureka42",
+  "owner": {
+    "name": "eureka42"
+  },
+  "plugins": [
+    {
+      "name": "doneandnext",
+      "description": "Keeps a detailed DONEANDNEXT.md (idea, done, next) and resumes every session exactly where it stopped.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
