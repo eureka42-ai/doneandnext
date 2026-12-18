@@ -1,6 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "eureka42",
+  "description": "Plugins by eureka42 for Claude Code.",
   "owner": {
     "name": "eureka42"
   },
