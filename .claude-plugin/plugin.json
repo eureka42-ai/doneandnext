@@ -1,7 +1,7 @@
 {
   "name": "doneandnext",
-  "version": "1.1.1",
-  "description": "Doneandnext by eureka42: keeps a detailed DONEANDNEXT.md with the project's idea, what is done (commits, merges, deploys) and what comes next, so every new session picks up exactly where the last one stopped.",
+  "version": "1.2.0",
+  "description": "Doneandnext by eureka42: mantém um DONEANDNEXT.md detalhado com a ideia do projeto, o que já foi feito (commits, merges, deploys) e o que falta fazer, e salva sozinho. Cada nova sessão continua exatamente de onde a anterior parou.",
   "author": {
     "name": "eureka42"
   },

@@ -1,14 +1,14 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "eureka42",
-  "description": "Plugins by eureka42 for Claude Code.",
+  "description": "Plugins da Eureka42 para o Claude Code.",
   "owner": {
     "name": "eureka42"
   },
   "plugins": [
     {
       "name": "doneandnext",
-      "description": "Keeps a detailed DONEANDNEXT.md (idea, done, next) and resumes every session exactly where it stopped.",
+      "description": "Mantém um DONEANDNEXT.md (ideia, feito, próximo) salvo automaticamente e retoma cada sessão de onde parou.",
       "source": "./",
       "category": "productivity"
     }
