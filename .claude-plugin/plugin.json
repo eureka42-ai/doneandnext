@@ -6,5 +6,13 @@
     "name": "eureka42"
   },
   "license": "MIT",
-  "keywords": ["handoff", "memory", "progress", "resume", "context"]
+  "keywords": [
+    "handoff",
+    "memory",
+    "progress",
+    "resume",
+    "context"
+  ],
+  "homepage": "https://github.com/eureka42-ai/doneandnext",
+  "repository": "https://github.com/eureka42-ai/doneandnext"
 }

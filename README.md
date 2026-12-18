@@ -9,7 +9,7 @@ A Claude Code plugin that never lets a project lose its thread.
 ## Install
 
 ```
-/plugin marketplace add <github-user>/doneandnext
+/plugin marketplace add eureka42-ai/doneandnext
 /plugin install doneandnext@eureka42
 ```
 
